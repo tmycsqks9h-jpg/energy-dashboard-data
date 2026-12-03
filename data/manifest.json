@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-02T17:45:34+00:00",
- "bundle_sha256": "0d2faf6cb1ad917ea1c0acb2c867fdc46cf88dd1003e3f582c6059ad1083023b",
- "bundle_bytes": 841441,
+ "generated_at": "2026-12-03T19:54:14+00:00",
+ "bundle_sha256": "c8f890ecd88617ded991d629ff801bc8fad7bd481754ed38c622c7d245796a66",
+ "bundle_bytes": 846512,
  "series": [
   {
    "key": "wti",
@@ -13,13 +13,13 @@
    "label": "WTI crude, Cushing OK spot",
    "unit": "$/bbl",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:27+00:00",
-   "sha256": "14ad9c3f78c0c82e5e03d78e721e3ab41cce62e18f9ead745bfbdfbb598b9309",
+   "fetched_at": "2026-12-03T19:53:29+00:00",
+   "sha256": "d2be8d6e06654b34e534a51e3aa2252580a1a77fbe68ba4abd238b81ee4647bd",
    "age_hours": 0.0,
    "eia_name": "Cushing, OK WTI Spot Price FOB (Dollars per Barrel)",
    "first_obs": "1986-01-02",
-   "last_obs": "2026-11-24",
-   "observations": 9552
+   "last_obs": "2026-12-01",
+   "observations": 9556
   },
   {
    "key": "brent",
@@ -31,13 +31,13 @@
    "label": "Brent crude, Europe spot",
    "unit": "$/bbl",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:27+00:00",
-   "sha256": "82ef9d6f48fbcce031f168a61c235e9b6cf5ce57c07a8f7bd201a30d7d85c0fb",
+   "fetched_at": "2026-12-03T19:53:30+00:00",
+   "sha256": "248f7d27a77de3e8fcfe72053c7b2206351c2396ac86f09d4591aacfb1df9bee",
    "age_hours": 0.0,
    "eia_name": "Europe Brent Spot Price FOB (Dollars per Barrel)",
    "first_obs": "1987-05-20",
-   "last_obs": "2026-11-24",
-   "observations": 9137
+   "last_obs": "2026-12-01",
+   "observations": 9142
   },
   {
    "key": "gc_gasoline",
@@ -49,13 +49,13 @@
    "label": "Gulf Coast conventional gasoline spot",
    "unit": "$/gal",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:27+00:00",
-   "sha256": "148421e14658f3c2153da6bd1b0575dbc3edf7551d121b8512bd5994cf015165",
+   "fetched_at": "2026-12-03T19:53:31+00:00",
+   "sha256": "579107acfc3f33960caeafe95543ce1e089200b9edb6000e749d4f754d2c7768",
    "age_hours": 0.0,
    "eia_name": "U.S. Gulf Coast Conventional Gasoline Regular Spot Price FOB (Dollars per Gallon)",
    "first_obs": "1986-06-02",
-   "last_obs": "2026-11-24",
-   "observations": 9247
+   "last_obs": "2026-12-01",
+   "observations": 9251
   },
   {
    "key": "gc_ulsd",
@@ -67,13 +67,13 @@
    "label": "Gulf Coast ULSD spot",
    "unit": "$/gal",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:27+00:00",
-   "sha256": "a50ed770ce5e70ba39c22bec697c8c2117e57daaace5cc06e567377ac3b629c6",
+   "fetched_at": "2026-12-03T19:53:31+00:00",
+   "sha256": "ddd409b5f979d78ddcbf11212d072c2cbe92ad87b393f3ba4e9cd858fd236cb2",
    "age_hours": 0.0,
    "eia_name": "U.S. Gulf Coast Ultra-Low Sulfur No 2 Diesel Spot Price (Dollars per Gallon)",
    "first_obs": "2006-06-14",
-   "last_obs": "2026-11-24",
-   "observations": 5129
+   "last_obs": "2026-12-01",
+   "observations": 5133
   },
   {
    "key": "gc_jet",
@@ -85,13 +85,13 @@
    "label": "Gulf Coast jet fuel spot",
    "unit": "$/gal",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:27+00:00",
-   "sha256": "2c92707254cac1a5012c744876b63f3dfe5bbac9c5e24dd8fc6d6652b56a42cd",
+   "fetched_at": "2026-12-03T19:53:31+00:00",
+   "sha256": "da075132f3925da7d234d82b0936359c6c93299992ee790e61057994f0323305",
    "age_hours": 0.0,
    "eia_name": "U.S. Gulf Coast Kerosene-Type Jet Fuel Spot Price FOB (Dollars per Gallon)",
    "first_obs": "1990-04-02",
-   "last_obs": "2026-11-24",
-   "observations": 8086
+   "last_obs": "2026-12-01",
+   "observations": 8090
   },
   {
    "key": "nyh_gasoline",
@@ -103,13 +103,13 @@
    "label": "New York Harbor conventional gasoline spot",
    "unit": "$/gal",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:27+00:00",
-   "sha256": "7404fff416210bcfd96c9125af466d2f6be0ee2c31ea182dadbc58106ec94773",
+   "fetched_at": "2026-12-03T19:53:32+00:00",
+   "sha256": "75890f0155a0b30acd893c4c2ba29794e85150fb24b370396e6167adcb48305e",
    "age_hours": 0.0,
    "eia_name": "New York Harbor Conventional Gasoline Regular Spot Price FOB (Dollars per Gallon)",
    "first_obs": "1986-06-02",
-   "last_obs": "2026-11-24",
-   "observations": 9186
+   "last_obs": "2026-12-01",
+   "observations": 9190
   },
   {
    "key": "nyh_ulsd",
@@ -121,13 +121,13 @@
    "label": "New York Harbor ULSD spot",
    "unit": "$/gal",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:27+00:00",
-   "sha256": "e4fd8175cd4168bf5e7eca120f7e1f3e4047e1d2803a5c0ab247e7d78eeead75",
+   "fetched_at": "2026-12-03T19:53:32+00:00",
+   "sha256": "6defd6fbf6e28f12e9b5dd350a3630d8e0c2c46f2fd8160e5de7390a76378344",
    "age_hours": 0.0,
    "eia_name": "New York Harbor Ultra-Low Sulfur No 2 Diesel Spot Price (Dollars per Gallon)",
    "first_obs": "2006-06-14",
-   "last_obs": "2026-11-24",
-   "observations": 5131
+   "last_obs": "2026-12-01",
+   "observations": 5135
   },
   {
    "key": "nyh_heating_oil",
@@ -139,13 +139,13 @@
    "label": "New York Harbor No. 2 heating oil spot",
    "unit": "$/gal",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:28+00:00",
-   "sha256": "ac7fcc5fcc9f9509f18a0740605e6d24a9a0f6ca6a67cb983d74b082fa2daec1",
+   "fetched_at": "2026-12-03T19:53:32+00:00",
+   "sha256": "84894f4f77869bac26cdeae76b5fd935c33b2e0ac724a4ae6ea4dcdfa3f4c046",
    "age_hours": 0.0,
    "eia_name": "New York Harbor No. 2 Heating Oil Spot Price FOB (Dollars per Gallon)",
    "first_obs": "1986-06-02",
-   "last_obs": "2026-11-24",
-   "observations": 8835
+   "last_obs": "2026-12-01",
+   "observations": 8839
   },
   {
    "key": "la_rbob",
@@ -157,13 +157,13 @@
    "label": "Los Angeles reformulated RBOB gasoline spot",
    "unit": "$/gal",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:28+00:00",
-   "sha256": "39577b50894859bb26e15480132269413aeb317bf42ee1ecf04b43275a9352c9",
+   "fetched_at": "2026-12-03T19:53:32+00:00",
+   "sha256": "bbd371375f8c662bd7cbe4466e6032b10f21ba8598c0b96dc6dc2048f528d26d",
    "age_hours": 0.0,
    "eia_name": "Los Angeles Reformulated RBOB Regular Gasoline Spot Price (Dollars per Gallon)",
    "first_obs": "2003-03-17",
-   "last_obs": "2026-11-24",
-   "observations": 5655
+   "last_obs": "2026-12-01",
+   "observations": 5659
   },
   {
    "key": "la_carb_diesel",
@@ -175,13 +175,13 @@
    "label": "Los Angeles CARB ULSD spot",
    "unit": "$/gal",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:28+00:00",
-   "sha256": "c9daa581307f9290c3320b3e4d6269c3eabcc5d1c55ad993ad2570c1e30696ae",
+   "fetched_at": "2026-12-03T19:53:33+00:00",
+   "sha256": "7b56e30d19ad8c0f03dd1e86e99d40a584704cbd3febcabae14a30df76f132b7",
    "age_hours": 0.0,
    "eia_name": "Los Angeles, CA Ultra-Low Sulfur CARB Diesel Spot Price (Dollars per Gallon)",
    "first_obs": "1996-04-17",
-   "last_obs": "2026-11-24",
-   "observations": 6747
+   "last_obs": "2026-12-01",
+   "observations": 6751
   },
   {
    "key": "mb_propane",
@@ -193,13 +193,13 @@
    "label": "Mont Belvieu propane spot",
    "unit": "$/gal",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:28+00:00",
-   "sha256": "b78e7eb7a51aca13d7d47b220d5ae6cdcffec77e96ec9e692a5b7e1cda2f9219",
+   "fetched_at": "2026-12-03T19:53:33+00:00",
+   "sha256": "0c29636a43c3ae21e7d93997e2f31ff433f935dda5a4b7bbeccb6e077394dd24",
    "age_hours": 0.0,
    "eia_name": "Mont Belvieu, TX Propane Spot Price FOB (Dollars per Gallon)",
    "first_obs": "1992-07-09",
-   "last_obs": "2026-11-24",
-   "observations": 8161
+   "last_obs": "2026-12-01",
+   "observations": 8165
   },
   {
    "key": "henry_hub",
@@ -211,13 +211,13 @@
    "label": "Henry Hub natural gas spot",
    "unit": "$/MMBtu",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:28+00:00",
-   "sha256": "8555abf9948843d852a1814b56859fe041485d60ac33f1157a7deea24eeafa4d",
+   "fetched_at": "2026-12-03T19:53:33+00:00",
+   "sha256": "b0040ae75248cad8cb40acbbbafef3d75682ad00e742799a8e28beac5bcfee81",
    "age_hours": 0.0,
    "eia_name": "Henry Hub Natural Gas Spot Price (Dollars per Million Btu)",
    "first_obs": "1997-01-07",
-   "last_obs": "2026-11-24",
-   "observations": 7505
+   "last_obs": "2026-12-01",
+   "observations": 5741
   },
   {
    "key": "util_us",
@@ -229,13 +229,13 @@
    "label": "US refinery utilization",
    "unit": "%",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:28+00:00",
-   "sha256": "0662c7e15426605f677d4f7c736c47ea78eeb400e520cdf029468aa1137f0019",
+   "fetched_at": "2026-12-03T19:53:34+00:00",
+   "sha256": "134b155da3dde29325e593b2e309d5a5e79c689c77883a4c84a29ad2b8ae8ce8",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Percent Utilization of Refinery Operable Capacity (Percent)",
    "first_obs": "1990-11-02",
-   "last_obs": "2026-11-20",
-   "observations": 1882
+   "last_obs": "2026-11-27",
+   "observations": 1883
   },
   {
    "key": "util_padd3",
@@ -247,13 +247,13 @@
    "label": "Gulf Coast (PADD 3) refinery utilization",
    "unit": "%",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:28+00:00",
-   "sha256": "9f7816b911df8e276eb09a385eb4a2e5c2abf6991d3928eb8807df18eb1f3d6b",
+   "fetched_at": "2026-12-03T19:53:34+00:00",
+   "sha256": "6d3f2d23f003316e9e62433c2ede755b964e3d5ce88cd294ba7dde74d815b7d1",
    "age_hours": 0.0,
    "eia_name": "Weekly Gulf Coast (PADD 3) Percent Utilization of Refinery Operable Capacity (Percent)",
    "first_obs": "2010-06-04",
-   "last_obs": "2026-11-20",
-   "observations": 860
+   "last_obs": "2026-11-27",
+   "observations": 861
   },
   {
    "key": "crude_inputs",
@@ -265,13 +265,13 @@
    "label": "US refiner net crude inputs",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:28+00:00",
-   "sha256": "f5bd20eadd0bf96f9b69a969fdb3e3248cc8cfc5fcbc510459bdfe177789cf6a",
+   "fetched_at": "2026-12-03T19:53:34+00:00",
+   "sha256": "a1119e8e73ee7aa861c48b74f3c10c04f2340ea7d67ab01e9b1ce176556cd79a",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Refiner Net Input of Crude Oil  (Thousand Barrels per Day)",
    "first_obs": "1982-08-20",
-   "last_obs": "2026-11-20",
-   "observations": 2304
+   "last_obs": "2026-11-27",
+   "observations": 2305
   },
   {
    "key": "crude_inputs_padd3",
@@ -283,13 +283,13 @@
    "label": "Gulf Coast (PADD 3) refiner net crude inputs",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:28+00:00",
-   "sha256": "86079580169c01a5de4ff4c1f9c575ab597cc063fed9fd0781cf522ead83a308",
+   "fetched_at": "2026-12-03T19:53:34+00:00",
+   "sha256": "51b3a4de3094aa28cc0e3a1305dc641d6ff6307d28e386475b2944a0b5fa4f3c",
    "age_hours": 0.0,
    "eia_name": "Weekly Gulf Coast (PADD 3) Refiner Net Input of Crude Oil  (Thousand Barrels per Day)",
    "first_obs": "1992-09-11",
-   "last_obs": "2026-11-20",
-   "observations": 1785
+   "last_obs": "2026-11-27",
+   "observations": 1786
   },
   {
    "key": "gross_inputs",
@@ -301,13 +301,13 @@
    "label": "US gross refinery inputs",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:28+00:00",
-   "sha256": "230b2985b75079b0b5292e1a198b459f0b8c6f9b95eccb3aa3986dec576e9922",
+   "fetched_at": "2026-12-03T19:53:34+00:00",
+   "sha256": "13d41d2f1ac2205b7ba1f494b0f610eca65b819e7cbca854425aaf69e2f2a940",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Gross Inputs into Refineries  (Thousand Barrels per Day)",
    "first_obs": "1990-01-05",
-   "last_obs": "2026-11-20",
-   "observations": 1925
+   "last_obs": "2026-11-27",
+   "observations": 1926
   },
   {
    "key": "operable_capacity",
@@ -319,13 +319,13 @@
    "label": "US operable crude distillation capacity",
    "unit": "kb/cd",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "e6e04b8a655b23e70b7976c57953c398548f980634a485f3c2d4fc84aeb044be",
+   "fetched_at": "2026-12-03T19:53:35+00:00",
+   "sha256": "a91438ef8d6465bbc845b69f66f7727efb4baae7f9c09887ab6509aee9804401",
    "age_hours": 0.0,
    "eia_name": "Weekly U. S. Operable Crude Oil Distillation Capacity   (Thousand Barrels per Calendar Day)",
    "first_obs": "1990-01-05",
-   "last_obs": "2026-11-20",
-   "observations": 1925
+   "last_obs": "2026-11-27",
+   "observations": 1926
   },
   {
    "key": "gasoline_production",
@@ -337,13 +337,13 @@
    "label": "US finished motor gasoline production",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "da9c8b68ecfa741b111ffc65660405ac38cf3145b5f687c89b457731bbccb262",
+   "fetched_at": "2026-12-03T19:53:35+00:00",
+   "sha256": "6841b4e92d30d4e121b7382c6df4e2045578ec5090b6c8413c61bf147e8d650c",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Refiner and Blender Adjusted Net Production of Finished Motor Gasoline  (Thousand Barrels per Day)",
    "first_obs": "1982-12-24",
-   "last_obs": "2026-11-20",
-   "observations": 2289
+   "last_obs": "2026-11-27",
+   "observations": 2290
   },
   {
    "key": "distillate_production",
@@ -355,13 +355,13 @@
    "label": "US distillate production",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "2b223909f4c11ce64e55fcc4a0307fe1add160631b74e201e496ef0b386858f4",
+   "fetched_at": "2026-12-03T19:53:35+00:00",
+   "sha256": "6118bc4d653f8fb4ca6bb6f1e75ee38208c94b5d01626b2fe80080d649957659",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Refiner and Blender Net Production of Distillate Fuel Oil  (Thousand Barrels per Day)",
    "first_obs": "1982-08-20",
-   "last_obs": "2026-11-20",
-   "observations": 2304
+   "last_obs": "2026-11-27",
+   "observations": 2305
   },
   {
    "key": "crude_stocks_ex_spr",
@@ -373,13 +373,13 @@
    "label": "US commercial crude stocks (excluding SPR)",
    "unit": "kbbl",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "9561d778db939bc60cbe2dbc56aa30f8691b1796c481df5be38085e842067d99",
+   "fetched_at": "2026-12-03T19:53:35+00:00",
+   "sha256": "34c18c9264d1db9bdd42e693c47d8efbf7cc83ec83e8285e2e5640101cc1930a",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Ending Stocks excluding SPR of Crude Oil  (Thousand Barrels)",
    "first_obs": "1982-08-20",
-   "last_obs": "2026-11-20",
-   "observations": 2304
+   "last_obs": "2026-11-27",
+   "observations": 2305
   },
   {
    "key": "crude_stocks_total",
@@ -391,13 +391,13 @@
    "label": "US crude stocks including SPR",
    "unit": "kbbl",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "c98585a964f6c1aecf995c1bb8702407900305501b4b111fac3fd7306a783686",
+   "fetched_at": "2026-12-03T19:53:35+00:00",
+   "sha256": "bc80019c8b0c77a4ded5e0e4b9a230ff6be8e14dd54fdfc2932fa413e7bc9437",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Ending Stocks of Crude Oil  (Thousand Barrels)",
    "first_obs": "1982-08-20",
-   "last_obs": "2026-11-20",
-   "observations": 2304
+   "last_obs": "2026-11-27",
+   "observations": 2305
   },
   {
    "key": "spr",
@@ -409,13 +409,13 @@
    "label": "Strategic Petroleum Reserve",
    "unit": "kbbl",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "cab4cd4c4f231d77f8d5ca3125a1c5b19faf872daa448e79bb95521bf44d3680",
+   "fetched_at": "2026-12-03T19:53:36+00:00",
+   "sha256": "e37ffa28c9729bcefbffbb6f9cd18f66f311a89ffd171a2ab4c00adb6a1babba",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Ending Stocks of Crude Oil in SPR  (Thousand Barrels)",
    "first_obs": "1982-08-20",
-   "last_obs": "2026-11-20",
-   "observations": 2304
+   "last_obs": "2026-11-27",
+   "observations": 2305
   },
   {
    "key": "cushing_stocks",
@@ -427,13 +427,13 @@
    "label": "Cushing OK crude stocks",
    "unit": "kbbl",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "6b2a570a02c43c77dd1522641edadf9d2095106256f332d9b7a368ba24471485",
+   "fetched_at": "2026-12-03T19:53:36+00:00",
+   "sha256": "7c6ea5bb46e8e1cf036827c39b0c4c0aac8e707a2e5fef5d6e7e1dde8035c199",
    "age_hours": 0.0,
    "eia_name": "Weekly Cushing, OK Ending Stocks excluding SPR of Crude Oil  (Thousand Barrels)",
    "first_obs": "2004-04-09",
-   "last_obs": "2026-11-20",
-   "observations": 1181
+   "last_obs": "2026-11-27",
+   "observations": 1182
   },
   {
    "key": "gasoline_stocks",
@@ -445,13 +445,13 @@
    "label": "US total motor gasoline stocks",
    "unit": "kbbl",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "8d0881ffae71ccf1280dd07473abbb8756cc0c99748b42592ec4ee7fc9318abb",
+   "fetched_at": "2026-12-03T19:53:36+00:00",
+   "sha256": "bd03b28997fa60b8a9ebc42615ddfcc44e6696e38e49fdba3b37c3e2c985115e",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Ending Stocks of Total Gasoline  (Thousand Barrels)",
    "first_obs": "1990-01-05",
-   "last_obs": "2026-11-20",
-   "observations": 1925
+   "last_obs": "2026-11-27",
+   "observations": 1926
   },
   {
    "key": "distillate_stocks",
@@ -463,13 +463,13 @@
    "label": "US distillate stocks",
    "unit": "kbbl",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "8a7d9bd0831b99a526f23019c2e7511463fd296eead93c87826155b7c1179f75",
+   "fetched_at": "2026-12-03T19:53:36+00:00",
+   "sha256": "6170a7a4351056a7ad888b977d9776500070c950f30d4d84c88ea6538e478932",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Ending Stocks of Distillate Fuel Oil  (Thousand Barrels)",
    "first_obs": "1982-08-20",
-   "last_obs": "2026-11-20",
-   "observations": 2304
+   "last_obs": "2026-11-27",
+   "observations": 2305
   },
   {
    "key": "jet_stocks",
@@ -481,13 +481,13 @@
    "label": "US jet fuel stocks",
    "unit": "kbbl",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "2d5e6293c98a12498d61cf08d7cf98e2021c25674d058c3bbc4a6f1cdbfe6066",
+   "fetched_at": "2026-12-03T19:53:36+00:00",
+   "sha256": "0cb2acf9c0e4c1dbef2b237cff2ddd2c082c64b0a4488d4f6efbb645e34a0f26",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Ending Stocks of Kerosene-Type Jet Fuel  (Thousand Barrels)",
    "first_obs": "1982-08-20",
-   "last_obs": "2026-11-20",
-   "observations": 2304
+   "last_obs": "2026-11-27",
+   "observations": 2305
   },
   {
    "key": "total_stocks",
@@ -499,13 +499,13 @@
    "label": "US crude and product stocks",
    "unit": "kbbl",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "4ca10d3970b7570300b3205b5b751bbc77e460dceacba6952700ecf36a719c90",
+   "fetched_at": "2026-12-03T19:53:37+00:00",
+   "sha256": "be4d23c13163f1ef26ad3330499d85e533cd5b6c593834410728f8fcdeb03828",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Ending Stocks of Crude Oil and Petroleum Products  (Thousand Barrels)",
    "first_obs": "1990-01-05",
-   "last_obs": "2026-11-20",
-   "observations": 1925
+   "last_obs": "2026-11-27",
+   "observations": 1926
   },
   {
    "key": "gasoline_supplied",
@@ -517,13 +517,13 @@
    "label": "US gasoline product supplied",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "ae493ea2d54526f662f9d547c916dcf5b68794a04a30a2da1ce42af8325b1935",
+   "fetched_at": "2026-12-03T19:53:37+00:00",
+   "sha256": "f4e207f083539a65adee42c77d4e6d2ce5c742f09f88c0e7e70ef85d16cb6ab4",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Product Supplied of Finished Motor Gasoline  (Thousand Barrels per Day)",
    "first_obs": "1991-02-08",
-   "last_obs": "2026-11-20",
-   "observations": 1868
+   "last_obs": "2026-11-27",
+   "observations": 1869
   },
   {
    "key": "distillate_supplied",
@@ -535,13 +535,13 @@
    "label": "US distillate product supplied",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "5a5abcef57bd7285ff01ecb1e081f49bb385ca483b4afbd8a83e16cd8d93c557",
+   "fetched_at": "2026-12-03T19:53:37+00:00",
+   "sha256": "463ea8a7d5f6768ff0fb9e97439ac97ded1e7071e7f3c23aad4b76453d611402",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Product Supplied of Distillate Fuel Oil  (Thousand Barrels per Day)",
    "first_obs": "1991-02-08",
-   "last_obs": "2026-11-20",
-   "observations": 1868
+   "last_obs": "2026-11-27",
+   "observations": 1869
   },
   {
    "key": "jet_supplied",
@@ -553,13 +553,13 @@
    "label": "US jet fuel product supplied",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "434336efff32319e36116be119cfe03bfe3fdcd9c88545c0d385aac58c46f7fa",
+   "fetched_at": "2026-12-03T19:53:37+00:00",
+   "sha256": "2e43276c16a1e93bef99b7f06afcf429be4681d2c17f86c99bb3f64db1fb88d4",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Product Supplied of Kerosene-Type Jet Fuel  (Thousand Barrels per Day)",
    "first_obs": "1991-02-08",
-   "last_obs": "2026-11-20",
-   "observations": 1868
+   "last_obs": "2026-11-27",
+   "observations": 1869
   },
   {
    "key": "products_supplied",
@@ -571,13 +571,13 @@
    "label": "US total petroleum products supplied",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:29+00:00",
-   "sha256": "d2f5527f90e21957b0d7e264504e9542ae54de27b638e96c93f28021a8e74f9f",
+   "fetched_at": "2026-12-03T19:53:38+00:00",
+   "sha256": "8f272e53f1442f580a3a012f1ade7a6ada878c5d6c4366791afda9cc50344b54",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Product Supplied of Petroleum Products  (Thousand Barrels per Day)",
    "first_obs": "1990-11-09",
-   "last_obs": "2026-11-20",
-   "observations": 1880
+   "last_obs": "2026-11-27",
+   "observations": 1881
   },
   {
    "key": "crude_production",
@@ -589,13 +589,13 @@
    "label": "US crude oil production",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:30+00:00",
-   "sha256": "0d28ba1d9afc42f27fb993b95ebeedb3a3af8983631cb2a6972874b7fb36bae4",
+   "fetched_at": "2026-12-03T19:53:38+00:00",
+   "sha256": "b0661706e42f9d52d4eb21820fa30c1c6f936a4360a998085f05e5b1037ff3f0",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Field Production of Crude Oil  (Thousand Barrels per Day)",
    "first_obs": "1983-01-07",
-   "last_obs": "2026-11-20",
-   "observations": 2287
+   "last_obs": "2026-11-27",
+   "observations": 2288
   },
   {
    "key": "crude_imports",
@@ -607,13 +607,13 @@
    "label": "US crude imports",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:30+00:00",
-   "sha256": "3a499853977a7f1c4509e819752f0707b33a3b9c47c2b59ade1e3f68e1bed7d7",
+   "fetched_at": "2026-12-03T19:53:38+00:00",
+   "sha256": "dd761bae69af695bdf174aa2a3764824336b43e6cf1c87857ac5fff3e36c4a91",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Imports of Crude Oil  (Thousand Barrels per Day)",
    "first_obs": "1990-01-05",
-   "last_obs": "2026-11-20",
-   "observations": 1925
+   "last_obs": "2026-11-27",
+   "observations": 1926
   },
   {
    "key": "crude_exports",
@@ -625,13 +625,13 @@
    "label": "US crude exports",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:30+00:00",
-   "sha256": "04929a2fef04098a7b18a08c299659f98e5505d27cb67c28aaf32e0db9ba03e0",
+   "fetched_at": "2026-12-03T19:53:38+00:00",
+   "sha256": "f3b3ca8f0b74072aed28a90b82ccbb2ed5d064739a59d926c34598570bad3b85",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Exports of Crude Oil  (Thousand Barrels per Day)",
    "first_obs": "1991-02-08",
-   "last_obs": "2026-11-20",
-   "observations": 1868
+   "last_obs": "2026-11-27",
+   "observations": 1869
   },
   {
    "key": "product_exports",
@@ -643,13 +643,13 @@
    "label": "US petroleum product exports",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:30+00:00",
-   "sha256": "629721a8fd998de33ef660fbcfc342478a56482d2280d84612932c197720080a",
+   "fetched_at": "2026-12-03T19:53:39+00:00",
+   "sha256": "8e6da84adc782792eea2a2b6f315c180a224e27a93071fc921e2a5b0ca24f97c",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Exports of Total Petroleum Products  (Thousand Barrels per Day)",
    "first_obs": "1991-02-08",
-   "last_obs": "2026-11-20",
-   "observations": 1867
+   "last_obs": "2026-11-27",
+   "observations": 1868
   },
   {
    "key": "product_imports",
@@ -661,13 +661,13 @@
    "label": "US petroleum product imports",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:30+00:00",
-   "sha256": "c47ef812268daadce1d61f40de6040dc7e1bcafab5588c1b1e9593d007ac3085",
+   "fetched_at": "2026-12-03T19:53:39+00:00",
+   "sha256": "3a314bff18028765d6d934c1a3d643d981bf95bc9ece9c5a5d829d325377f13f",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Imports of Total Petroleum Products  (Thousand Barrels per Day)",
    "first_obs": "1990-01-05",
-   "last_obs": "2026-11-20",
-   "observations": 1925
+   "last_obs": "2026-11-27",
+   "observations": 1926
   },
   {
    "key": "gasoline_exports",
@@ -679,13 +679,13 @@
    "label": "US total motor gasoline exports",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:30+00:00",
-   "sha256": "4a682f040d91f02a19852f4dbe2121a9bd88d46f27c8544512fcc788a8acb641",
+   "fetched_at": "2026-12-03T19:53:39+00:00",
+   "sha256": "342c0a7378ba687e0c5951200d8a57e8b8ad92b1130e20c6a7df5865b512038a",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Exports of Total Motor Gasoline (Thousand Barrels per Day)",
    "first_obs": "2010-06-04",
-   "last_obs": "2026-11-20",
-   "observations": 860
+   "last_obs": "2026-11-27",
+   "observations": 861
   },
   {
    "key": "distillate_exports",
@@ -697,13 +697,13 @@
    "label": "US distillate exports",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:30+00:00",
-   "sha256": "e1860aeb4bbaafdbdb689ef931b46fa256d8161f57ee7bdb222fd5d30e29a6e7",
+   "fetched_at": "2026-12-03T19:53:40+00:00",
+   "sha256": "29148a855caf16515c414c663ae30551c319ad9f0e5589e64728b6991256008f",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Exports of Total Distillate  (Thousand Barrels per Day)",
    "first_obs": "2010-06-04",
-   "last_obs": "2026-11-20",
-   "observations": 860
+   "last_obs": "2026-11-27",
+   "observations": 861
   },
   {
    "key": "jet_exports",
@@ -715,13 +715,13 @@
    "label": "US jet fuel exports",
    "unit": "kb/d",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:30+00:00",
-   "sha256": "7d7e170dc8487d2fe7fa91b818dd4a407e8a5e0e17743cf3c688742c7b59dda1",
+   "fetched_at": "2026-12-03T19:53:40+00:00",
+   "sha256": "b809ac96012ef7dbaf83f56ab3c3f46821a06a1cbd4027eb5ad6aecc2256d996",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Exports of Kerosene-Type Jet Fuel  (Thousand Barrels per Day)",
    "first_obs": "2010-06-04",
-   "last_obs": "2026-11-20",
-   "observations": 860
+   "last_obs": "2026-11-27",
+   "observations": 861
   },
   {
    "key": "retail_gasoline",
@@ -733,7 +733,7 @@
    "label": "US regular gasoline retail price",
    "unit": "$/gal",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:30+00:00",
+   "fetched_at": "2026-12-03T19:53:40+00:00",
    "sha256": "2d7abd03efe35d32b296edb84e618c6562f460d69e85ca6355a9ef18af2c6005",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. Regular All Formulations Retail Gasoline Prices  (Dollars per Gallon)",
@@ -751,7 +751,7 @@
    "label": "US on-highway diesel retail price",
    "unit": "$/gal",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:30+00:00",
+   "fetched_at": "2026-12-03T19:53:40+00:00",
    "sha256": "1d96c2ac4e3cae9ef98ce6431f434eaac553fc3ce309fbe7876839bb82bfd100",
    "age_hours": 0.0,
    "eia_name": "Weekly U.S. No 2 Diesel Retail Prices  (Dollars per Gallon)",
@@ -769,13 +769,13 @@
    "label": "Lower 48 working gas in storage",
    "unit": "Bcf",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:30+00:00",
-   "sha256": "d1eebd8fc4622f99cefa7e4a242c6d35a7641f4baf16ce62330a18a987e164b4",
+   "fetched_at": "2026-12-03T19:53:40+00:00",
+   "sha256": "79c56858203ff697ba2a0b0ba1c206e7f28e06f2482e615b7e88dc8fb4faf9ae",
    "age_hours": 0.0,
    "eia_name": "Weekly Lower 48 States Natural Gas Working Underground Storage (Billion Cubic Feet)",
    "first_obs": "2010-01-01",
-   "last_obs": "2026-11-20",
-   "observations": 882
+   "last_obs": "2026-11-27",
+   "observations": 883
   },
   {
    "key": "rigs_us",
@@ -787,7 +787,7 @@
    "label": "US rotary rigs in operation (EIA monthly)",
    "unit": "rigs",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:30+00:00",
+   "fetched_at": "2026-12-03T19:53:41+00:00",
    "sha256": "249e6025ca1f15f5a5de01c40b457e142d0dd8fff731abebc40ecb30ce49dd55",
    "age_hours": 0.0,
    "eia_name": "U.S. Crude Oil and Natural Gas Rotary Rigs in Operation (Count)",
@@ -804,13 +804,9 @@
    "key": "wcs",
    "label": "Western Canadian Select, monthly average",
    "unit": "$/bbl",
-   "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:31+00:00",
-   "sha256": "c54d317d844373e7e8d8ba7661a83cabedd1068e2cea7cff1f3018cfd5d329b8",
-   "age_hours": 0.0,
-   "first_obs": "2005-01-01",
-   "last_obs": "2026-10-01",
-   "observations": 262
+   "status": "stale",
+   "error": "no rows for WCS; rows=0; types=[]; sample=None",
+   "note": "reused the previous bundle because this run could not produce the series"
   },
   {
    "source": "Alberta Economic Dashboard",
@@ -821,13 +817,9 @@
    "key": "wti_monthly_alberta",
    "label": "WTI, monthly average (Alberta source)",
    "unit": "$/bbl",
-   "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:31+00:00",
-   "sha256": "c54d317d844373e7e8d8ba7661a83cabedd1068e2cea7cff1f3018cfd5d329b8",
-   "age_hours": 0.0,
-   "first_obs": "1986-01-01",
-   "last_obs": "2026-10-01",
-   "observations": 490
+   "status": "stale",
+   "error": "no rows for WTI; rows=0; types=[]; sample=None",
+   "note": "reused the previous bundle because this run could not produce the series"
   },
   {
    "source": "Alberta Economic Dashboard",
@@ -838,30 +830,22 @@
    "key": "alberta_gas_reference",
    "label": "Alberta natural gas reference price",
    "unit": "C$/GJ",
-   "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:31+00:00",
-   "sha256": "eda2e4266a58fda09c632516ed5b3b7042c876c4529d5936824154f0d565b859",
-   "age_hours": 0.0,
-   "first_obs": "1988-01-01",
-   "last_obs": "2026-09-01",
-   "observations": 465
+   "status": "stale",
+   "error": "no rows for NatGas; rows=0; types=[]; sample=None",
+   "note": "reused the previous bundle because this run could not produce the series"
   },
   {
    "key": "cad_usd",
-   "source": "Bank of Canada (Valet API)",
-   "series_id": "FXUSDCAD",
+   "source": "FRED (Federal Reserve Board H.10)",
+   "series_id": "DEXCAUS",
    "frequency": "daily",
-   "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2016-01-01",
-   "page": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/",
+   "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCAUS",
+   "page": "https://fred.stlouisfed.org/series/DEXCAUS",
    "label": "Canadian dollars per US dollar",
    "unit": "C$/US$",
-   "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:31+00:00",
-   "sha256": "884af60e4a727d212c3fab1807a97a5f0f707e1fe8f02dff84a31a54aa6e671f",
-   "age_hours": 0.0,
-   "first_obs": "2017-01-03",
-   "last_obs": "2026-12-01",
-   "observations": 2473
+   "note": "reused the previous bundle because this run could not produce the series",
+   "status": "stale",
+   "error": "TimeoutError: The read operation timed out"
   },
   {
    "key": "brent_wti",
@@ -871,20 +855,8 @@
    "unit": "$/bbl",
    "frequency": "daily",
    "first_obs": "1987-05-20",
-   "last_obs": "2026-11-24",
-   "observations": 8445,
-   "status": "derived"
-  },
-  {
-   "key": "wcs_wti",
-   "source": "derived",
-   "series_id": "wcs − wti (Alberta monthly)",
-   "label": "WCS minus WTI, monthly average",
-   "unit": "$/bbl",
-   "frequency": "monthly",
-   "first_obs": "2005-01-01",
-   "last_obs": "2026-10-01",
-   "observations": 262,
+   "last_obs": "2026-12-01",
+   "observations": 8449,
    "status": "derived"
   },
   {
@@ -895,8 +867,8 @@
    "unit": "$/bbl",
    "frequency": "daily",
    "first_obs": "2006-06-14",
-   "last_obs": "2026-11-24",
-   "observations": 5019,
+   "last_obs": "2026-12-01",
+   "observations": 5023,
    "status": "derived"
   },
   {
@@ -907,8 +879,8 @@
    "unit": "$/bbl",
    "frequency": "daily",
    "first_obs": "2006-06-14",
-   "last_obs": "2026-11-24",
-   "observations": 5019,
+   "last_obs": "2026-12-01",
+   "observations": 5023,
    "status": "derived"
   },
   {
@@ -919,8 +891,8 @@
    "unit": "$/bbl",
    "frequency": "daily",
    "first_obs": "2006-06-14",
-   "last_obs": "2026-11-24",
-   "observations": 5019,
+   "last_obs": "2026-12-01",
+   "observations": 5023,
    "status": "derived"
   },
   {
@@ -931,8 +903,8 @@
    "unit": "$/bbl",
    "frequency": "daily",
    "first_obs": "2006-06-14",
-   "last_obs": "2026-11-24",
-   "observations": 5019,
+   "last_obs": "2026-12-01",
+   "observations": 5023,
    "status": "derived"
   },
   {
@@ -943,8 +915,8 @@
    "unit": "$/bbl",
    "frequency": "daily",
    "first_obs": "1990-04-02",
-   "last_obs": "2026-11-24",
-   "observations": 7608,
+   "last_obs": "2026-12-01",
+   "observations": 7612,
    "status": "derived"
   },
   {
@@ -955,8 +927,8 @@
    "unit": "$/bbl",
    "frequency": "daily",
    "first_obs": "2006-06-14",
-   "last_obs": "2026-11-24",
-   "observations": 5040,
+   "last_obs": "2026-12-01",
+   "observations": 5044,
    "status": "derived"
   },
   {
@@ -967,8 +939,8 @@
    "unit": "$/bbl",
    "frequency": "daily",
    "first_obs": "2003-03-19",
-   "last_obs": "2026-11-24",
-   "observations": 5261,
+   "last_obs": "2026-12-01",
+   "observations": 5265,
    "status": "derived"
   },
   {
@@ -979,8 +951,8 @@
    "unit": "$/bbl",
    "frequency": "daily",
    "first_obs": "1986-06-02",
-   "last_obs": "2026-11-24",
-   "observations": 8499,
+   "last_obs": "2026-12-01",
+   "observations": 8503,
    "status": "derived"
   },
   {
@@ -991,8 +963,8 @@
    "unit": "$/bbl",
    "frequency": "daily",
    "first_obs": "2006-06-14",
-   "last_obs": "2026-11-24",
-   "observations": 5128,
+   "last_obs": "2026-12-01",
+   "observations": 5132,
    "status": "derived"
   },
   {
@@ -1003,32 +975,8 @@
    "unit": "$/bbl",
    "frequency": "daily",
    "first_obs": "2003-03-17",
-   "last_obs": "2026-11-24",
-   "observations": 5505,
-   "status": "derived"
-  },
-  {
-   "key": "alberta_gas_usd",
-   "source": "derived",
-   "series_id": "alberta_gas_reference (C$/GJ) × 1.055056 GJ/MMBtu ÷ monthly mean cad_usd",
-   "label": "Alberta natural gas reference price in US$/MMBtu",
-   "unit": "$/MMBtu",
-   "frequency": "monthly",
-   "first_obs": "2017-01-01",
-   "last_obs": "2026-09-01",
-   "observations": 117,
-   "status": "derived"
-  },
-  {
-   "key": "henry_hub_monthly",
-   "source": "derived",
-   "series_id": "henry_hub monthly mean",
-   "label": "Henry Hub spot, monthly average",
-   "unit": "$/MMBtu",
-   "frequency": "monthly",
-   "first_obs": "1997-01-01",
-   "last_obs": "2026-11-01",
-   "observations": 359,
+   "last_obs": "2026-12-01",
+   "observations": 5509,
    "status": "derived"
   },
   {
@@ -1039,8 +987,8 @@
    "unit": "$/bbl",
    "frequency": "daily",
    "first_obs": "2006-06-14",
-   "last_obs": "2026-11-24",
-   "observations": 5084,
+   "last_obs": "2026-12-01",
+   "observations": 5088,
    "status": "derived"
   },
   {
@@ -1075,8 +1023,8 @@
    "unit": "days",
    "frequency": "weekly",
    "first_obs": "1982-08-20",
-   "last_obs": "2026-11-20",
-   "observations": 2304,
+   "last_obs": "2026-11-27",
+   "observations": 2305,
    "status": "derived"
   },
   {
@@ -1087,8 +1035,8 @@
    "unit": "days",
    "frequency": "weekly",
    "first_obs": "1991-02-08",
-   "last_obs": "2026-11-20",
-   "observations": 1868,
+   "last_obs": "2026-11-27",
+   "observations": 1869,
    "status": "derived"
   },
   {
@@ -1099,8 +1047,8 @@
    "unit": "days",
    "frequency": "weekly",
    "first_obs": "1991-02-08",
-   "last_obs": "2026-11-20",
-   "observations": 1868,
+   "last_obs": "2026-11-27",
+   "observations": 1869,
    "status": "derived"
   },
   {
@@ -1111,8 +1059,8 @@
    "unit": "kb/d",
    "frequency": "weekly",
    "first_obs": "1991-03-01",
-   "last_obs": "2026-11-20",
-   "observations": 1865,
+   "last_obs": "2026-11-27",
+   "observations": 1866,
    "status": "derived"
   },
   {
@@ -1123,8 +1071,8 @@
    "unit": "kb/d",
    "frequency": "weekly",
    "first_obs": "1991-03-01",
-   "last_obs": "2026-11-20",
-   "observations": 1865,
+   "last_obs": "2026-11-27",
+   "observations": 1866,
    "status": "derived"
   },
   {
@@ -1135,8 +1083,8 @@
    "unit": "kb/d",
    "frequency": "weekly",
    "first_obs": "1991-03-01",
-   "last_obs": "2026-11-20",
-   "observations": 1865,
+   "last_obs": "2026-11-27",
+   "observations": 1866,
    "status": "derived"
   },
   {
@@ -1147,39 +1095,65 @@
    "unit": "kb/d",
    "frequency": "weekly",
    "first_obs": "1990-11-30",
-   "last_obs": "2026-11-20",
-   "observations": 1877,
+   "last_obs": "2026-11-27",
+   "observations": 1878,
    "status": "derived"
   },
   {
    "key": "equities",
    "source": "Yahoo Finance via yfinance",
-   "series_id": "APA, CHRD, CNQ, COP, CRAK, CVE, CVI, DINO, DK, DVN, EOG, FANG, IMO, MPC, OVV, OXY, PARR, PBF, PR, SPY, SU, VLO, XLE, XOP",
+   "series_id": "APA, CHRD, CNQ, COP, CRAK, CVE, CVI, DINO, DK, DVN, EOG, FANG, IMO, MPC, OVV, OXY, PARR, PBF, PR, PSX, SPY, SU, VLO, XLE, XOP",
    "frequency": "daily (weekly for members)",
    "url": "https://finance.yahoo.com",
    "label": "Equity prices for performance baskets and returns table",
    "unit": "dividend-adjusted close; published only as indexed levels and percentage returns",
    "status": "fresh",
-   "fetched_at": "2026-12-02T17:45:34+00:00",
-   "sha256": "67ab7c7163fba3a5b1d981d23d275f6718cd02474fc36555bebb974aa77794be",
+   "fetched_at": "2026-12-03T19:54:14+00:00",
+   "sha256": "d4de89e88f0f253a9ec2a7527726ad91871dbb5e995a625bbe3b57b795f480c3",
    "snapshot": "cache/equities_daily.csv (local, not published)",
    "first_obs": "2016-01-04",
-   "last_obs": "2026-12-01",
-   "observations": 2744,
+   "last_obs": "2026-12-02",
+   "observations": 2745,
    "excluded": [
-    "CTRA",
-    "PSX"
+    "CTRA"
    ],
    "splices": {
     "CHRD": "2020-11-20"
    }
+  },
+  {
+   "key": "wcs_wti",
+   "source": "derived",
+   "series_id": "wcs − wti (Alberta monthly)",
+   "label": "WCS minus WTI, monthly average",
+   "unit": "$/bbl",
+   "status": "stale",
+   "note": "reused the previous bundle because this run could not produce the series"
+  },
+  {
+   "key": "alberta_gas_usd",
+   "source": "derived",
+   "series_id": "alberta_gas_reference (C$/GJ) × 1.055056 GJ/MMBtu ÷ monthly mean cad_usd",
+   "label": "Alberta natural gas reference price in US$/MMBtu",
+   "unit": "$/MMBtu",
+   "status": "stale",
+   "note": "reused the previous bundle because this run could not produce the series"
+  },
+  {
+   "key": "henry_hub_monthly",
+   "source": "derived",
+   "series_id": "henry_hub monthly mean",
+   "label": "Henry Hub spot, monthly average",
+   "unit": "$/MMBtu",
+   "status": "stale",
+   "note": "reused the previous bundle because this run could not produce the series"
   }
  ],
  "notes": [
   "EIA data are public domain (https://www.eia.gov/about/copyrights_reuse.php).",
   "Alberta Economic Dashboard data are released under the Open Government Licence - Alberta.",
   "Equity prices come from Yahoo Finance through the yfinance package; the published bundle contains only indexed levels and percentage returns, no price levels.",
-  "Bank of Canada (Valet API) supplies the Canadian dollar exchange rate, used only to express the Alberta gas price in US$/MMBtu.",
+  "FRED (Federal Reserve Board H.10) supplies the Canadian dollar exchange rate, used only to express the Alberta gas price in US$/MMBtu.",
   "Baker Hughes weekly rig counts are not fetched: the download requires a browser session; EIA monthly rig counts are used instead."
  ]
 }
